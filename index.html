@@ -3,99 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Senior System Administrator with 10+ years designing, securing, and operating enterprise IT infrastructure.">
     <title>Fady Nabil Saad | Senior System Administrator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
+<div class="beam" aria-hidden="true"></div>
+<div class="grid" aria-hidden="true"></div>
+<div class="halo" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Sections">
+    <a class="brand" href="#top">Fady Saad</a>
+    <div>
+        <a href="#focus">Focus</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header class="hero" id="top">
     <h1>Fady Nabil Saad</h1>
-    <p>Senior System Administrator</p>
+    <p class="role">Senior System Administrator</p>
+    <p class="lead">
+        10+ years of experience designing, securing, and operating enterprise IT infrastructure
+        across on-premises and cloud environments. Specialized in Windows Server, VMware, Azure,
+        identity management, and security operations, with a strong focus on availability,
+        scalability, and business continuity.
+    </p>
+    <div class="actions">
+        <a class="btn primary" href="#projects">See key projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+    </div>
 </header>
 
-<section class="container">
-    <h2>Profile</h2>
-    <p>
-        Senior System Administrator with 10+ years of experience designing, securing, and operating
-        enterprise IT infrastructure across on-premises and cloud environments.
-        Specialized in Windows Server, VMware, Azure, identity management, and security operations,
-        with a strong focus on availability, scalability, and business continuity.
-    </p>
-</section>
+<main>
 
-<section class="container">
-    <h2>Professional Focus</h2>
-    <ul>
-        <li>Enterprise Windows Server & Active Directory environments</li>
+<section class="split" id="focus">
+    <h2>Professional focus</h2>
+    <ul class="rows">
+        <li>Enterprise Windows Server &amp; Active Directory environments</li>
         <li>VMware vSphere / ESXi infrastructure design and operations</li>
-        <li>Hybrid Cloud & Identity (Azure, Office 365, Azure AD Connect)</li>
-        <li>Backup, Disaster Recovery & Business Continuity</li>
+        <li>Hybrid Cloud &amp; Identity (Azure, Office 365, Azure AD Connect)</li>
+        <li>Backup, Disaster Recovery &amp; Business Continuity</li>
         <li>Security hardening, endpoint protection, and compliance</li>
     </ul>
 </section>
 
-<section class="container">
-    <h2>Key Projects</h2>
-
-    <h3>Enterprise Backup & Disaster Recovery</h3>
-    <p>
-        Designed and managed Veeam-based backup strategies for critical production systems,
-        ensuring data integrity, recovery readiness, and reduced operational risk.
-    </p>
-
-    <h3>Hybrid Identity & Office 365 Migration</h3>
-    <p>
-        Led Office 365 migrations and implemented Azure AD Connect to synchronize on-premises
-        Active Directory with cloud identity, improving access reliability and centralized identity management.
-    </p>
-
-    <h3>Multi-Site Infrastructure Operations</h3>
-    <p>
-        Designed and supported IT infrastructure across multiple geographically distributed sites,
-        maintaining system availability under demanding operational conditions.
-    </p>
+<section class="split" id="projects">
+    <h2>Key projects</h2>
+    <div>
+        <article class="panel">
+            <h3>Enterprise Backup &amp; Disaster Recovery</h3>
+            <p>Designed and managed Veeam-based backup strategies for critical production systems, ensuring data integrity, recovery readiness, and reduced operational risk.</p>
+        </article>
+        <article class="panel">
+            <h3>Hybrid Identity &amp; Office 365 Migration</h3>
+            <p>Led Office 365 migrations and implemented Azure AD Connect to synchronize on-premises Active Directory with cloud identity, improving access reliability and centralized identity management.</p>
+        </article>
+        <article class="panel">
+            <h3>Multi-Site Infrastructure Operations</h3>
+            <p>Designed and supported IT infrastructure across multiple geographically distributed sites, maintaining system availability under demanding operational conditions.</p>
+        </article>
+    </div>
 </section>
 
-<section class="container">
-    <h2>Technical Stack</h2>
-    <ul>
-        <li><strong>OS & Identity:</strong> Windows Server, Active Directory, Azure AD, MIM</li>
-        <li><strong>Virtualization:</strong> VMware vSphere, ESXi, vCenter</li>
-        <li><strong>Cloud:</strong> Microsoft Azure, Office 365</li>
-        <li><strong>Security:</strong> CrowdStrike, Cisco Secure Endpoint AMP, Microsoft Defender, Mimecast</li>
-        <li><strong>Backup & DR:</strong> Veeam Backup & Replication, Quorum</li>
-        <li><strong>Networking:</strong> VPNs, Firewalls, Switching</li>
-    </ul>
+<section class="split" id="stack">
+    <h2>Technical stack</h2>
+    <dl class="stack">
+        <div><dt>OS &amp; Identity</dt><dd><span>Windows Server</span><span>Active Directory</span><span>Azure AD</span><span>MIM</span></dd></div>
+        <div><dt>Virtualization</dt><dd><span>VMware vSphere</span><span>ESXi</span><span>vCenter</span></dd></div>
+        <div><dt>Cloud</dt><dd><span>Microsoft Azure</span><span>Office 365</span></dd></div>
+        <div><dt>Security</dt><dd><span>CrowdStrike</span><span>Cisco Secure Endpoint AMP</span><span>Microsoft Defender</span><span>Mimecast</span></dd></div>
+        <div><dt>Backup &amp; DR</dt><dd><span>Veeam Backup &amp; Replication</span><span>Quorum</span></dd></div>
+        <div><dt>Networking</dt><dd><span>VPNs</span><span>Firewalls</span><span>Switching</span></dd></div>
+    </dl>
 </section>
 
-<section class="container">
-    <h2>Certification</h2>
-    <ul>
-        <li>Certified Nexthink Associate</li>
-    </ul>
+<section class="split" id="credentials">
+    <h2>Certification &amp; training</h2>
+    <div class="pair">
+        <article class="panel">
+            <h3>Certification</h3>
+            <ul class="rows">
+                <li>Certified Nexthink Associate</li>
+            </ul>
+        </article>
+        <article class="panel">
+            <h3>Courses and training</h3>
+            <ul class="rows">
+                <li>ITIL 4 Foundation</li>
+                <li>Cisco CyberOps Associate</li>
+                <li>Cisco CCNA v7: Enterprise Networking, Security &amp; Automation</li>
+                <li>Microsoft Azure Fundamentals</li>
+            </ul>
+        </article>
+    </div>
 </section>
 
-<section class="container">
-    <h2>Courses and Training</h2>
-    <ul>
-        <li>ITIL 4 Foundation (course)</li>
-        <li>Cisco CyberOps Associate (course)</li>
-        <li>Cisco CCNA v7: Enterprise Networking, Security &amp; Automation (course)</li>
-        <li>Microsoft Azure Fundamentals (course)</li>
-    </ul>
-</section>
-
-<section class="container">
+<section class="split" id="contact">
     <h2>Contact</h2>
-    <p>
-        📍 Dubai, United Arab Emirates<br>
-        🔗 <a href="https://www.linkedin.com/in/fady-saad-it/" target="_blank">LinkedIn Profile</a>
-    </p>
+    <div>
+        <p class="where">Dubai, United Arab Emirates</p>
+        <a class="btn primary" href="https://www.linkedin.com/in/fady-saad-it/" target="_blank" rel="noopener">LinkedIn profile</a>
+    </div>
 </section>
+
+</main>
 
 <footer>
-    <p>© 2025 Fady Nabil Saad</p>
+    <p>© 2026 Fady Nabil Saad</p>
 </footer>
+
+<script>
+const root = document.documentElement, panels = [...document.querySelectorAll('.panel')];
+let raf;
+addEventListener('pointermove', e => {
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => {
+        root.style.setProperty('--mx', e.clientX + 'px');
+        root.style.setProperty('--my', e.clientY + 'px');
+        panels.forEach(p => {
+            const b = p.getBoundingClientRect();
+            p.style.setProperty('--px', (e.clientX - b.left) + 'px');
+            p.style.setProperty('--py', (e.clientY - b.top) + 'px');
+        });
+    });
+}, { passive: true });
+</script>
 
 </body>
 </html>
